@@ -1,3 +1,6 @@
+﻿/*
+
+package banco.ui;
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
@@ -10,7 +13,7 @@ package TelaOperacoes;
  */
 public class java extends javax.swing.JFrame {
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(java.class.getName());
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(TelaExtrato.class.getName());
 
     /**
      * Creates new form java
@@ -99,7 +102,7 @@ public class java extends javax.swing.JFrame {
 
         jLabel1.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabel1.setForeground(new java.awt.Color(178, 34, 34));
-        jLabel1.setText("Número da Conta:");
+        jLabel1.setText("NÃºmero da Conta:");
 
         jTextField1.setBackground(new java.awt.Color(255, 255, 255));
         jTextField1.setForeground(new java.awt.Color(0, 0, 0));
@@ -116,7 +119,7 @@ public class java extends javax.swing.JFrame {
 
         jLabel4.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabel4.setForeground(new java.awt.Color(178, 34, 34));
-        jLabel4.setText("Números:");
+        jLabel4.setText("NÃºmeros:");
 
         jLabel5.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabel5.setForeground(new java.awt.Color(178, 34, 34));
@@ -202,7 +205,7 @@ public class java extends javax.swing.JFrame {
                 {null, null, null, null}
             },
             new String [] {
-                "Data/Hora", "Tipo", "Descrição", "Valor"
+                "Data/Hora", "Tipo", "DescriÃ§Ã£o", "Valor"
             }
         ));
         jTable1.setSelectionBackground(new java.awt.Color(178, 34, 34));
@@ -330,3 +333,4 @@ public class java extends javax.swing.JFrame {
     private javax.swing.JTextField jTextField1;
     // End of variables declaration//GEN-END:variables
 }
+

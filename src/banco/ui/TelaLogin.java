@@ -1,4 +1,5 @@
-
+﻿
+package banco.ui;
 import java.awt.Color;
 
 /*
@@ -10,14 +11,14 @@ import java.awt.Color;
  *
  * @author maikillo
  */
-public class TelaMenuPrincipal extends javax.swing.JFrame {
+public class TelaLogin extends javax.swing.JFrame {
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(TelaMenuPrincipal.class.getName());
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(TelaLogin.class.getName());
 
     /**
-     * Creates new form TelaMenuPrincipal
+     * Creates new form TelaLogin
      */
-    public TelaMenuPrincipal() {
+    public TelaLogin() {
         initComponents();
     }
 
@@ -192,3 +193,4 @@ btnEntrar.addMouseListener(new java.awt.event.MouseAdapter() {
     private javax.swing.JLabel text_Titulo;
     // End of variables declaration//GEN-END:variables
 }
+

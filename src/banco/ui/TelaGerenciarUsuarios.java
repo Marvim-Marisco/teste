@@ -1,3 +1,6 @@
+﻿/*
+
+package banco.ui;
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
@@ -7,9 +10,9 @@
  *
  * @author mv387
  */
-public class TelaCadastroUsuario extends javax.swing.JFrame {
+public class TelaGerenciarUsuarios extends javax.swing.JFrame {
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(TelaCadastroUsuario.class.getName());
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(TelaGerenciarUsuarios.class.getName());
 
     /**
      * Creates new form TelaCadastroUsuario
@@ -53,7 +56,7 @@ public class TelaCadastroUsuario extends javax.swing.JFrame {
         jLabel2.setBackground(new java.awt.Color(255, 255, 255));
         jLabel2.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabel2.setForeground(new java.awt.Color(255, 255, 255));
-        jLabel2.setText("Gerenciamento de usuários ");
+        jLabel2.setText("Gerenciamento de usuÃ¡rios ");
 
         javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
         jPanel2.setLayout(jPanel2Layout);
@@ -96,7 +99,7 @@ public class TelaCadastroUsuario extends javax.swing.JFrame {
         jButton1.setBackground(new java.awt.Color(0, 153, 0));
         jButton1.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jButton1.setForeground(new java.awt.Color(255, 255, 255));
-        jButton1.setText("Novo Usuário");
+        jButton1.setText("Novo UsuÃ¡rio");
         jButton1.setBorder(javax.swing.BorderFactory.createEtchedBorder());
         jButton1.addActionListener(this::jButton1ActionPerformed);
 
@@ -225,3 +228,4 @@ public class TelaCadastroUsuario extends javax.swing.JFrame {
     private javax.swing.JTable jTable1;
     // End of variables declaration//GEN-END:variables
 }
+

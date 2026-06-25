@@ -1,3 +1,6 @@
+﻿/*
+
+package banco.ui;
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
@@ -10,7 +13,7 @@ package NewJFrameTelaExtrato;
  */
 public class java extends javax.swing.JFrame {
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(java.class.getName());
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(TelaOperacoes.class.getName());
 
     /**
      * Creates new form java
@@ -76,7 +79,7 @@ public class java extends javax.swing.JFrame {
 
         jLabel11.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabel11.setForeground(new java.awt.Color(255, 255, 255));
-        jLabel11.setText("Operações Financeiras");
+        jLabel11.setText("OperaÃ§Ãµes Financeiras");
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -120,7 +123,7 @@ public class java extends javax.swing.JFrame {
 
         jLabel10.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabel10.setForeground(new java.awt.Color(51, 51, 51));
-        jLabel10.setText("Valor do Depósito:");
+        jLabel10.setText("Valor do DepÃ³sito:");
 
         jButton2.setBackground(new java.awt.Color(0, 153, 51));
         jButton2.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
@@ -170,7 +173,7 @@ public class java extends javax.swing.JFrame {
                 .addContainerGap())
         );
 
-        jTabbedPane1.addTab("Depósito", jPanel4);
+        jTabbedPane1.addTab("DepÃ³sito", jPanel4);
 
         jPanel5.setBackground(new java.awt.Color(255, 255, 255));
         jPanel5.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
@@ -249,7 +252,7 @@ public class java extends javax.swing.JFrame {
 
         jLabel16.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabel16.setForeground(new java.awt.Color(51, 51, 51));
-        jLabel16.setText("Valor da Transfêrencia:");
+        jLabel16.setText("Valor da TransfÃªrencia:");
 
         jFormattedTextField4.setBackground(new java.awt.Color(255, 255, 255));
         jFormattedTextField4.setBorder(javax.swing.BorderFactory.createEtchedBorder());
@@ -299,11 +302,11 @@ public class java extends javax.swing.JFrame {
                 .addContainerGap())
         );
 
-        jTabbedPane1.addTab("Transferêcia", jPanel6);
+        jTabbedPane1.addTab("TransferÃªcia", jPanel6);
 
         jLabel1.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabel1.setForeground(new java.awt.Color(178, 34, 34));
-        jLabel1.setText("Número da Conta:");
+        jLabel1.setText("NÃºmero da Conta:");
 
         jTextField1.setBackground(new java.awt.Color(255, 255, 255));
         jTextField1.setForeground(new java.awt.Color(0, 0, 0));
@@ -522,3 +525,4 @@ public class java extends javax.swing.JFrame {
     private javax.swing.JTextField jTextField1;
     // End of variables declaration//GEN-END:variables
 }
+

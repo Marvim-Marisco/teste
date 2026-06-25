@@ -1,3 +1,6 @@
+﻿/*
+
+package banco.ui;
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
@@ -49,7 +52,7 @@ public class TelaMenuPrincipal extends javax.swing.JFrame {
         jButton2.setBackground(new java.awt.Color(102, 102, 102));
         jButton2.setFont(jButton2.getFont().deriveFont(jButton2.getFont().getStyle() | java.awt.Font.BOLD));
         jButton2.setForeground(new java.awt.Color(255, 255, 255));
-        jButton2.setText("Gerenciar Usuários");
+        jButton2.setText("Gerenciar UsuÃ¡rios");
         jButton2.setToolTipText("");
         jButton2.setCursor(new java.awt.Cursor(java.awt.Cursor.E_RESIZE_CURSOR));
         jButton2.addActionListener(this::jButton2ActionPerformed);
@@ -70,13 +73,13 @@ public class TelaMenuPrincipal extends javax.swing.JFrame {
         jButton5.setBackground(new java.awt.Color(204, 51, 0));
         jButton5.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         jButton5.setForeground(new java.awt.Color(255, 255, 255));
-        jButton5.setText("Conta Poupança");
+        jButton5.setText("Conta PoupanÃ§a");
         jButton5.addActionListener(this::jButton5ActionPerformed);
 
         jButton6.setBackground(new java.awt.Color(102, 0, 204));
         jButton6.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         jButton6.setForeground(new java.awt.Color(255, 255, 255));
-        jButton6.setText("Operações Bancária");
+        jButton6.setText("OperaÃ§Ãµes BancÃ¡ria");
         jButton6.addActionListener(this::jButton6ActionPerformed);
 
         jButton7.setBackground(new java.awt.Color(51, 102, 255));
@@ -287,3 +290,4 @@ public class TelaMenuPrincipal extends javax.swing.JFrame {
     private javax.swing.JPanel jPanel3;
     // End of variables declaration//GEN-END:variables
 }
+

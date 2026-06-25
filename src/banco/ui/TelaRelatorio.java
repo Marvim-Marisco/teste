@@ -1,16 +1,10 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
- */
-package TelaRelatorio;
-
-/**
+﻿package banco.ui;\r\n\r\n/**
  *
  * @author mv387
  */
 public class java extends javax.swing.JFrame {
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(java.class.getName());
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(TelaRelatorio.class.getName());
 
     /**
      * Creates new form java
@@ -61,7 +55,7 @@ public class java extends javax.swing.JFrame {
         jLabel9.setBackground(new java.awt.Color(255, 255, 255));
         jLabel9.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabel9.setForeground(new java.awt.Color(255, 255, 255));
-        jLabel9.setText("Relatório Geral");
+        jLabel9.setText("RelatÃ³rio Geral");
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -100,7 +94,7 @@ public class java extends javax.swing.JFrame {
 
         jLabel3.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         jLabel3.setForeground(new java.awt.Color(178, 34, 34));
-        jLabel3.setText("Total de Contas Poupança:");
+        jLabel3.setText("Total de Contas PoupanÃ§a:");
 
         javax.swing.GroupLayout jPanel4Layout = new javax.swing.GroupLayout(jPanel4);
         jPanel4.setLayout(jPanel4Layout);
@@ -127,7 +121,7 @@ public class java extends javax.swing.JFrame {
 
         jLabel4.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
         jLabel4.setForeground(new java.awt.Color(178, 34, 34));
-        jLabel4.setText("Patrómonio total do Banco:");
+        jLabel4.setText("PatrÃ³monio total do Banco:");
 
         javax.swing.GroupLayout jPanel6Layout = new javax.swing.GroupLayout(jPanel6);
         jPanel6.setLayout(jPanel6Layout);
@@ -186,7 +180,7 @@ public class java extends javax.swing.JFrame {
                 {null, null, null, null}
             },
             new String [] {
-                "Número", "Titular", "Tipo", "Saldo"
+                "NÃºmero", "Titular", "Tipo", "Saldo"
             }
         ));
         jScrollPane1.setViewportView(jTable1);
@@ -311,3 +305,5 @@ public class java extends javax.swing.JFrame {
     private javax.swing.JTable jTable1;
     // End of variables declaration//GEN-END:variables
 }
+
+

@@ -1,16 +1,10 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
- */
-package TelaCadastroContaPoupanca;
-
-/**
+﻿package banco.ui;\r\n\r\n/**
  *
  * @author mv387
  */
 public class java extends javax.swing.JFrame {
     
-    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(java.class.getName());
+    private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(TelaCadastroContaPoupanca.class.getName());
 
     /**
      * Creates new form java
@@ -57,7 +51,7 @@ public class java extends javax.swing.JFrame {
 
         jLabel1.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabel1.setForeground(new java.awt.Color(255, 255, 255));
-        jLabel1.setText("Cadrastar Conta Poupança");
+        jLabel1.setText("Cadrastar Conta PoupanÃ§a");
 
         javax.swing.GroupLayout jPanel5Layout = new javax.swing.GroupLayout(jPanel5);
         jPanel5.setLayout(jPanel5Layout);
@@ -118,7 +112,7 @@ public class java extends javax.swing.JFrame {
 
         jLabel5.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabel5.setForeground(new java.awt.Color(178, 34, 34));
-        jLabel5.setText("Número da Conta:");
+        jLabel5.setText("NÃºmero da Conta:");
 
         jLabel6.setFont(new java.awt.Font("Segoe UI Black", 1, 14)); // NOI18N
         jLabel6.setForeground(new java.awt.Color(178, 34, 34));
@@ -281,3 +275,5 @@ public class java extends javax.swing.JFrame {
     private javax.swing.JPanel jPanel6;
     // End of variables declaration//GEN-END:variables
 }
+
+
